@@ -1,0 +1,41 @@
+﻿tipo,zona,sin_clasificar,agricultura_permanente,mineria_y_energia,agricultura_itinerante,extraccion_de_madera,incendios,asentamientos_e_infraestructura,otras_perturbaciones_naturales
+region,Caribe,2575,639710,12564,13678,1478,2885,1955,20417
+region,Andina,12298,1752988,11171,63322,75592,8214,10132,25868
+region,Borde,323,19734,154,8626,227,60,210,6490
+region,Orinoquia,6970,703886,2018,48574,6508,5757,1040,32501
+region,Pacifica,2710,124635,6149,39540,1910,18685,849,5210
+region,Amazonia,5411,1902289,441,133976,15104,3376,574,35278
+region,San Andres,3,15,0,12,0,0,40,76
+departamento,Antioquia,1496,561109,7575,22828,32168,780,3016,6208
+departamento,Atlántico,47,10300,188,1,5,25,388,18
+departamento,"Bogotá, D. C.",87,1002,4,0,81,23,431,8
+departamento,Bolívar,562,272265,3622,6152,190,2217,974,9526
+departamento,Boyacá,1453,36308,151,1248,1618,192,87,1400
+departamento,Caldas,240,45308,7,166,5013,0,101,358
+departamento,Caquetá,1311,875321,125,8975,2524,776,222,8147
+departamento,Cauca,1282,98113,339,6616,14753,326,532,2542
+departamento,Cesar,438,145405,4650,318,601,364,194,1943
+departamento,Córdoba,877,118050,812,15827,640,0,64,1882
+departamento,Cundinamarca,944,59678,166,48,2339,52,1558,1095
+departamento,Chocó,2740,76291,5731,25587,806,17997,457,4686
+departamento,Huila,546,75901,307,1095,51,77,268,736
+departamento,La Guajira,253,72748,3842,3441,1,328,163,280
+departamento,Magdalena,460,149634,57,4751,174,409,388,4381
+departamento,Meta,2696,645306,180,10056,1202,2380,374,9982
+departamento,Nariño,1272,105625,363,18238,906,217,179,2397
+departamento,Norte de Santander,645,248006,351,1004,589,6130,971,1554
+departamento,Quindío,64,12409,0,75,1579,0,113,35
+departamento,Risaralda,124,20610,0,696,2642,0,610,326
+departamento,Santander,1048,235063,1502,1838,574,103,1124,2154
+departamento,Sucre,405,39279,23,1347,0,206,58,5295
+departamento,Tolima,858,88671,92,539,636,124,409,1253
+departamento,Valle del Cauca,960,38734,67,2629,13593,41,798,1028
+departamento,Arauca,606,108087,1600,459,0,1192,322,4715
+departamento,Casanare,1140,103519,236,130,1660,235,239,3431
+departamento,Putumayo,405,348947,46,20880,574,0,403,5554
+departamento,"San Andrés, Providencia y Santa Catalina",3,15,0,12,0,0,40,76
+departamento,Amazonas,1719,4180,300,30244,4285,176,165,9373
+departamento,Guainía,1062,14570,90,23286,2853,564,54,15695
+departamento,Guaviare,882,450253,0,13850,3213,376,29,2080
+departamento,Vaupés,736,7103,3,55083,2613,304,50,2782
+departamento,Vichada,2928,75449,68,30308,2938,3361,19,14897
